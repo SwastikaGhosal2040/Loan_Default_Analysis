@@ -117,4 +117,4 @@ Also give a 95% confidence interval for the default rate of each risk segment (`
 
 ## 8. Deliverables
 
-`loan_default_eda.ipynb` (cleaning → EDA → tests table → segmentation) and a 1-page credit-policy recommendation.
+[`loan_default_eda.ipynb`](loan_default_eda.ipynb) (cleaning → EDA → tests table → segmentation) and a [1-page credit-policy recommendation](credit_policy_recommendation.docx).
